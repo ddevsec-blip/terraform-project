@@ -1,4 +1,4 @@
-name: Terraform Dev Deploy
+name: Terraform Dev Deploy-test
 on:
     push:
         branches:
