@@ -26,7 +26,7 @@ jobs:
             - name: AWS access using OIDC
               uses: aws-actions/configure-aws-credentials@v4
               with:
-                role-to-assume: arn:aws:iam::145023121102:role/oidc-role
+                role-to-assume: arn:aws:iam::145023121102:role/oidc-new-role
                 role-session-name: github-actions
                 aws-region: ap-southeast-2
             - name: Terraform init
@@ -51,7 +51,7 @@ jobs:
             - name: AWS access using OIDC
               uses: aws-actions/configure-aws-credentials@v4
               with:
-                role-to-assume: arn:aws:iam::145023121102:role/oidc-role
+                role-to-assume: arn:aws:iam::145023121102:role/oidc-new-role
                 role-session-name: github-actions
                 aws-region: ap-southeast-2
             - name: Terraform init
